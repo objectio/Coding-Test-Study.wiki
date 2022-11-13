@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/objectio/Coding-Test-Study">Home</a></h1>
+<h1><a href="https://github.com/objectio/Coding-Test-Study/wiki">Home</a></h1>
 <h1> 👩‍🏫 Presentation</h1>
    <ul>
       <li><a href="https://github.com/objectio/Coding-Test-Study/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-DFS%EC%99%80-BFS">1주차 : DFS & BFS</a></li>
