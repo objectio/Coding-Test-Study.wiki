@@ -7,4 +7,5 @@
    <ul>
       <li><a href="https://github.com/objectio/Coding-Test-Study/wiki/Team-Rule">Team Rule</a></li>
       <li><a href="https://github.com/objectio/Coding-Test-Study/wiki/Github-Rule">Github Rule</a></li>
+      <li><a href="https://github.com/objectio/Coding-Test-Study/wiki/Algorithm-Solution-Tips">Algorithm Solution Tips</a></li>
    </ul>
