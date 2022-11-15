@@ -18,5 +18,7 @@ ex ) `[ADD] 2557 - Hello World`
 
 
 ### Pull Request
-(다음 시간에 규칙 작성) <br>
-pr을 할 때에는 반드시 본인 이름의 라벨을 추가해주세요.
+ - [All] yy-mm-dd by user <br>
+ - [Baekjoon] yy-mm-dd by user <br>
+ - [Programmers] yy-mm-dd by user <br>
+pr을 할 때에는 반드시 본인 이름의 라벨과 상태 라벨을 추가해주세요.
