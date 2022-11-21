@@ -2,6 +2,7 @@
 <h1> 👩‍🏫 Presentation</h1>
    <ul>
       <li><a href="https://github.com/objectio/Coding-Test-Study/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-DFS%EC%99%80-BFS">[1주차] DFS & BFS</a></li>
+      <li><a href="https://github.com/objectio/Coding-Test-Study/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-Dynamic-Programming">[2주차] Dynamic Programming</a></li>
    </ul>
 <h1> 📚 Ground Rule</h1>
    <ul>
