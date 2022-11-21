@@ -47,4 +47,7 @@
 
 
 ## 숙제
+* [level 2] [땅따먹기](https://school.programmers.co.kr/learn/courses/30/lessons/12913)
+* [level 3] [멀리뛰기](https://school.programmers.co.kr/learn/courses/30/lessons/12914)
+* [level 3] [정수 삼각형](https://school.programmers.co.kr/learn/courses/30/lessons/43105)
 <img src="https://user-images.githubusercontent.com/62444591/203033963-531a8c24-b8cf-4d78-85d3-768680e0fd94.png" width=1000>
