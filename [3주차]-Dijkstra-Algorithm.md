@@ -83,7 +83,39 @@
 최소비용의 결과는 dist배열에 담기게 된다.<br>
 
 ![013](https://user-images.githubusercontent.com/78337047/207019232-c638759b-8819-4dcb-9893-43475b380687.png)<br><br>
+```c++
+int INF = 10000000;	//무한
+int n;	//정점 개수
+vector<pair<int,int>> map[100001];    //그래프(연결된 정점 번호, 간선 가중치)
 
+void dijkstra(int v) {
+	vector<int> dist(n, INF);
+	dist[v] = 0;
+	priority_queue<pair<int, int>> pq;	//정점까지의 거리, 정점의 번호
+	pq.push(make_pair(0, v));
+
+	while (!pq.empty()) {
+		int cost = -pq.top().first;	
+		int current = pq.top().second;
+		pq.pop();
+
+		//만약 지금 꺼낸 노드보다 더 짧은 거리 있다면 지금 꺼낸 것을 무시한다.
+		if (dist[current] < cost) continue;
+
+		//인접한 노드들을 모두 검사한다.
+		for (int i = 0; i < map[current].size(); i++) {
+			int there = map[current][i].first;
+			int nextDist = cost + map[current][i].second;
+
+			//더 짧은 경로를 발견하면 dist를 갱신하고 우선순위 큐에 넣는다.
+			if (dist[there] > nextDist) {
+				dist[there] = nextDist;
+				pq.push(make_pair(-nextDist, there));
+			}
+		}
+	}
+}
+```
 map 구조는 다음과 같다<br>
 ![image](https://user-images.githubusercontent.com/78337047/207057281-b3e65d3e-5ff5-4895-a79e-0ae21311d4c4.png)
 
