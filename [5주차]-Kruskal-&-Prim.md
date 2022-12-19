@@ -1,4 +1,4 @@
-# Kruskal & Prim (다익스트라 알고리즘)
+# Kruskal & Prim
 이번 주차는 최소신장트리(Minimum Spannig Tree)를 이해하고 이를 구하는 알고리즘인 크루스칼과 프림의 동작과정을 살펴보며 코드를 구현해보고자한다.
 ***
 # 목차
