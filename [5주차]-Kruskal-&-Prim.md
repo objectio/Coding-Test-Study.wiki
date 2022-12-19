@@ -6,7 +6,7 @@
 1. [크루스칼과 프림 비교](#2-크루스칼과-프림-비교) <br>
 1. [크루스칼 동작과정](#3-크루스칼-동작과정) <br>
 1. [크루스칼 구현 및 코드분석](#4-크루스칼-구현-및-코드분석)<br>
-1. [프림 동작과정 및 구현](#5-프림-동작과정)<br>
+1. [프림 동작과정 및 구현](#5-프림-동작과정-및-구현)<br>
 1. [연습문제](#6-연습문제)<br><br><br>
 
 
@@ -233,7 +233,7 @@ int main() {
 ![034](https://user-images.githubusercontent.com/78337047/208380820-e0f0f8c7-79fe-4f01-bc95-347992a3f730.png)
 ![035](https://user-images.githubusercontent.com/78337047/208380823-02f81bb4-89b9-4fb5-9406-c199e082e8a6.png)
 
-## 6. 숙제
+## 6. 연습문제
 [LEVEL3] 프로그래머스 - 섬 연결하기<br>
 https://school.programmers.co.kr/learn/courses/30/lessons/42861<br>
 
