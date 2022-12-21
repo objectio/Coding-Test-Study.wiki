@@ -17,19 +17,19 @@
 ![003](https://user-images.githubusercontent.com/78337047/208380402-643cd128-27b6-416b-960b-54a530369a0f.png)
 
 ## 3. 크루스칼 동작과정
-<img src="https://user-images.githubusercontent.com/78337047/208380457-a061e311-d13e-4989-a49f-7deff58c74e8.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380465-e28e69ee-f845-4435-85c8-b3fafae5c43a.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380465-e28e69ee-f845-4435-85c8-b3fafae5c43a.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380468-9d1110f3-052a-4d64-8cee-979c6c640190.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380470-a01b232d-b96c-469d-a13e-30bf0948fc33.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380471-a302b374-46b8-4aa9-9065-6e4bb21ea42d.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380473-0674feda-693f-44c8-8569-396a426c9984.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380474-3342d81b-7510-419e-9b10-fb72f9c8d872.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380475-80061172-353b-4a75-909b-5b6736f3a7b6.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380477-1a3e5596-7ccb-42aa-9a3c-2461f1335749.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380478-0a4e3b87-da64-4a43-9bef-6fcb9a389a05.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380481-cefd5442-b661-4f7e-8b2b-f57cc5d66c92.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380483-7dd3c7ae-94da-47cc-900a-f2ccf23633b3.png" width="600"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380457-a061e311-d13e-4989-a49f-7deff58c74e8.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380465-e28e69ee-f845-4435-85c8-b3fafae5c43a.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380465-e28e69ee-f845-4435-85c8-b3fafae5c43a.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380468-9d1110f3-052a-4d64-8cee-979c6c640190.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380470-a01b232d-b96c-469d-a13e-30bf0948fc33.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380471-a302b374-46b8-4aa9-9065-6e4bb21ea42d.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380473-0674feda-693f-44c8-8569-396a426c9984.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380474-3342d81b-7510-419e-9b10-fb72f9c8d872.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380475-80061172-353b-4a75-909b-5b6736f3a7b6.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380477-1a3e5596-7ccb-42aa-9a3c-2461f1335749.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380478-0a4e3b87-da64-4a43-9bef-6fcb9a389a05.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380481-cefd5442-b661-4f7e-8b2b-f57cc5d66c92.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380483-7dd3c7ae-94da-47cc-900a-f2ccf23633b3.png" width="500"/>
 
 
 ## 4. 크루스칼 구현 및 코드분석
@@ -112,18 +112,18 @@ int main() {
 }
 ```
 
-<img src="https://user-images.githubusercontent.com/78337047/208380536-c6af20c3-1950-45ae-97a2-7f82f1cdfcc6.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380542-ffa17684-9636-4250-8763-1e24996e74da.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380545-67ffc270-8e9f-47c3-b1b4-ee8e5749975e.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380549-44e0f20d-5665-446f-90f5-052ebfe8011a.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380554-4e92bdcd-b896-412b-98f2-058d0cc00eac.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380558-039a8442-1c96-4caf-8ca7-7f0d6cc58bfa.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380562-262c2c3d-2449-4ea4-840a-857c32d8b5ec.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380564-350b700e-9a0d-477b-ba49-e337b241093f.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380566-45a8a51a-6373-4347-bb42-23290d7bd666.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380569-686faaf0-5772-4b75-a98a-d07e26530e16.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380572-3007e815-762c-4e9d-8953-7df6c87a1681.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380575-06d40bbd-9453-4011-9c2f-662d55b1d619.png" width="600"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380536-c6af20c3-1950-45ae-97a2-7f82f1cdfcc6.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380542-ffa17684-9636-4250-8763-1e24996e74da.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380545-67ffc270-8e9f-47c3-b1b4-ee8e5749975e.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380549-44e0f20d-5665-446f-90f5-052ebfe8011a.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380554-4e92bdcd-b896-412b-98f2-058d0cc00eac.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380558-039a8442-1c96-4caf-8ca7-7f0d6cc58bfa.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380562-262c2c3d-2449-4ea4-840a-857c32d8b5ec.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380564-350b700e-9a0d-477b-ba49-e337b241093f.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380566-45a8a51a-6373-4347-bb42-23290d7bd666.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380569-686faaf0-5772-4b75-a98a-d07e26530e16.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380572-3007e815-762c-4e9d-8953-7df6c87a1681.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380575-06d40bbd-9453-4011-9c2f-662d55b1d619.png" width="500"/>
 
 
 ## 5. 프림 동작과정 및 구현
@@ -227,14 +227,14 @@ int main() {
 ```
 
 
-<img src="https://user-images.githubusercontent.com/78337047/208380796-a78c7786-f9ff-4459-b68c-acaaef77f802.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380803-8893d5bb-d3d9-445f-871c-04c3d08a285a.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380809-53a4e049-162c-4144-af96-e4ff91a4bb3c.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380811-cba1494d-9aa1-47d6-aa8a-736aa5b6b9b1.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380813-873d236e-74b2-4a37-8c7f-ca23847d0bab.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380816-7ca09559-17bc-4beb-af77-a27153f004d0.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380820-e0f0f8c7-79fe-4f01-bc95-347992a3f730.png" width="600"/>
-<img src="https://user-images.githubusercontent.com/78337047/208380823-02f81bb4-89b9-4fb5-9406-c199e082e8a6.png" width="600"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380796-a78c7786-f9ff-4459-b68c-acaaef77f802.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380803-8893d5bb-d3d9-445f-871c-04c3d08a285a.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380809-53a4e049-162c-4144-af96-e4ff91a4bb3c.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380811-cba1494d-9aa1-47d6-aa8a-736aa5b6b9b1.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380813-873d236e-74b2-4a37-8c7f-ca23847d0bab.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380816-7ca09559-17bc-4beb-af77-a27153f004d0.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380820-e0f0f8c7-79fe-4f01-bc95-347992a3f730.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/78337047/208380823-02f81bb4-89b9-4fb5-9406-c199e082e8a6.png" width="500"/>
 
 ## 6. 연습문제
 [LEVEL3] 프로그래머스 - 섬 연결하기<br>
